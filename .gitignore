@@ -1,0 +1,75 @@
+# Terraform# Terraform
+
+*.tfstate*.tfstate
+
+*.tfstate.**.tfstate.*
+
+*.tfvars*.tfvars
+
+*.tfvars.json*.tfvars.json
+
+.terraform/.terraform/
+
+.terraform.lock.hcl.terraform.lock.hcl
+
+terraform.tfstate.backupterraform.tfstate.backup
+
+
+
+# Kubernetes# Kubernetes
+
+kubeconfigkubeconfig
+
+*.kubeconfig*.kubeconfig
+
+
+
+# Secrets e arquivos sensíveis# Secrets e arquivos sensíveis
+
+*.pem*.pem
+
+*.key*.key
+
+*.crt*.crt
+
+secrets.yamlsecrets.yaml
+
+*-secret.yaml*-secret.yaml
+
+
+
+# Logs# Logs
+
+*.log*.log
+
+logs/logs/
+
+
+
+# OS específicos# OS específicos
+
+.DS_Store.DS_Store
+
+Thumbs.dbThumbs.db
+
+
+
+# IDE# IDE
+
+.vscode/.vscode/
+
+.idea/.idea/
+
+*.swp*.swp
+
+*.swo*.swo
+
+
+
+# Temporários# Temporários
+
+tmp/tmp/
+
+temp/temp/
+
+.tmp/.tmp/

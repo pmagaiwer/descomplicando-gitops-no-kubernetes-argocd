@@ -1,4 +1,5 @@
-# 🚀 Guia de Nivelamento — Argo Ecosystem (ArgoCD, Rollouts, Workflows e Events)
+# 🚀 Guia de Nivelamento 
+## Argo Ecosystem (ArgoCD, Rollouts, Workflows e Events) 
 
 Este repositório tem como objetivo nivelar o conhecimento sobre o ecossistema **Argo**, abordando seus principais componentes, conceitos e boas práticas de uso em pipelines modernos de **Continuous Delivery (CD)** e **GitOps**.
 
@@ -28,7 +29,7 @@ D --> E[Sincronização automática com cluster Kubernetes]
 E --> F[Argo Rollouts gerencia a estratégia de deploy]
 F --> G[Observabilidade com métricas e alertas]
 G --> H[Rollback automático se falhar]
-H --> I[Versão promovida para ambientes superiores (TST/PRD)]
+H --> I["Versão promovida para ambientes superiores TST/PRD"]
 ```
 
 ---
@@ -172,5 +173,7 @@ H --> I[Versão promovida para ambientes superiores (TST/PRD)]
 ---
 
 🧑‍💻 **Autor:** [Pierre Santos](https://github.com/pmagaiwer)
+
 📅 **Última atualização:** Novembro/2025  
+
 🏷️ **Objetivo:** Nivelar o conhecimento sobre o ecossistema Argo e padronizar práticas de GitOps.
